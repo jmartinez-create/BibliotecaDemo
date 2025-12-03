@@ -1,1 +1,1 @@
-Versió 1.0
+Versió 1.1
